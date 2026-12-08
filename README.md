@@ -4,11 +4,10 @@
 
 🇬🇧 A ray tracer written from scratch, step by step, in C++17. No external dependencies except the single-header [`stb_image_write.h`](https://github.com/nothings/stb) for PNG output.
 
-![Adım 1 / Step 1](docs/adim1-gradyan.png)
 
 ## Yol haritası / Roadmap
 
-- [x] **Adım 1:** Gradyan resmi (.ppm + .png) / Gradient image
+- [ ] **Adım 1:** Gradyan resmi (.ppm + .png) / Gradient image
 - [ ] **Adım 2:** `vec3` sınıfı (vektör matematiği) / Vector math
 - [ ] **Adım 3:** `ray` ve kamera, gökyüzü arka planı / Rays, camera, sky
 - [ ] **Adım 4:** Küre ile kesişim / Ray-sphere intersection
