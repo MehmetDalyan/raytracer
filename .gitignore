@@ -1,0 +1,15 @@
+# Derleme klasörleri / build folders
+build/
+out/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+CMakeSettings.json
+CMakeUserPresets.json
+
+# Üretilen resimler / generated images
+*.ppm
+image.png
