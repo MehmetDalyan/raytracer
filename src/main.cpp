@@ -1,6 +1,10 @@
 #include <iostream>
 #include <fstream>
+#include "vec3.h"
 using namespace std;
+
+
+
 int main() {
 	
 	int genislik = 256;
@@ -20,8 +24,11 @@ int main() {
 				dosya << r << " " << g << " " << b <<"\n";
 			}
 		}
-		
-		cout << "bitti";
+		vec3 v1(1, 2, 3), v2(4, 5, 6);
+		vec3 v3 =v1 + v2;
+		cout << v3.x;
+
+		cout << "\nbitti\n";
 	}
 
 	return 0;
