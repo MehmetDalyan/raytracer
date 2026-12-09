@@ -4,7 +4,23 @@
 #include "ray.h"
 using namespace std;
 
+
+bool hit_sphere(const vec3& merkez, double yaricap, const ray& r) {
+    vec3 oc = r.baslangic - merkez;              // merkezden ýþýnýn baþlangýcýna giden ok
+    double a = dot(r.yon, r.yon);                // t'nin katsayýsý
+    double b = 2.0 * dot(r.yon, oc);             // t'nin katsayýsý
+    double c = dot(oc, oc) - yaricap * yaricap;  // sabit terim
+    double diskriminant = b * b - 4 * a * c;     // lisedeki  = b - 4ac
+    return diskriminant >= 0;                    // ? 0 ise ýþýn küreye 
+}
+
+
 vec3 ray_color(const ray& r) {
+    if (hit_sphere(vec3(0, 0, 1), 0.5, r)) {
+        return vec3(1, 0, 0);
+    }
+
+
     vec3 birim = unic_vecktor(r.yon);
     double a = (birim.y + 1) / 2.0;
     vec3 beyaz(1, 1, 1),mavi(0.5,0.7,1.0);
@@ -38,8 +54,7 @@ int main() {
                 int l = renk.z * 255.999;
                 dosya << f << " " << o << " " << l<<"\n";
 
-                // SEN: renk.x, renk.y, renk.z'yi 255.999 ile çarp,
-                //      int'e çevir ve dosyaya yaz
+                
             }
         }
         cout << "Bitti!\n";
